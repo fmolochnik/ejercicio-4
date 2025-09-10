@@ -1,0 +1,16 @@
+<core:FragmentDefinition 
+  xmlns="sap.m"
+  xmlns:u="sap.ui.unified"
+  xmlns:core="sap.ui.core">
+  <Dialog
+    draggable="true"
+    title="{i18n>uploadTitle}"
+    resizable="false"
+    contentWidth="400px"
+    contentHeight="100px">
+    <content>
+        <Button text="Salir" press=".onExit"/>
+        <Text text="hello"/>
+    </content>
+  </Dialog>
+</core:FragmentDefinition>
